@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SeatSync — Study Space Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">S</span><span>SeatSync</span></div>
+      <div class="brand-sub">CAMPUS STUDY ASSISTANT</div>
+      <div class="nav-label">MENU</div>
+      <nav class="nav-list">
+        <button class="nav-btn active" data-view="dashboard"><span>⌂</span> Dashboard</button>
+        <button class="nav-btn" data-view="spaces"><span>▦</span> Study spaces</button>
+        <button class="nav-btn" data-view="alternative"><span>✦</span> Smart alternative</button>
+        <button class="nav-btn" data-view="session"><span>◉</span> My session</button>
+        <button class="nav-btn" data-view="profile"><span>♙</span> My profile</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="prototype-pill"><span class="dot"></span> Prototype mode</div><small>Sample occupancy data</small></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar"><div class="top-title">Your study space, made simple.</div><button class="avatar" id="avatarButton" title="Open profile">S</button></header>
+      <div class="content" id="appContent"></div>
+      <footer class="footer-note">SeatSync prototype · Seat counts and check-in actions are simulated, not live campus data.</footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
